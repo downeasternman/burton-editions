@@ -21,15 +21,17 @@ Burton’s unexpurgated 1885 translation. Click a note number to open the note.
 
 ## Other books
 
-- [Pilgrimage to Al-Madinah and Meccah](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah) — Burton’s 1853 journey to Medina and Mecca. [EPUB](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah/releases/download/v1.0.0/Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah.epub) · [Kobo](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah/releases/download/v1.0.0/Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah.kepub.epub)
+- [Pilgrimage to Al-Madinah and Meccah](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah) — complete book (both volumes). [EPUB](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah/releases/download/v2.0.0/Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah.epub) · [Kobo](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah/releases/download/v2.0.0/Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah.kepub.epub)
+- [Pilgrimage, Volume I](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah) — Egypt to Al-Madinah, Chapters I–XX. [EPUB](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah/releases/download/v2.0.0/Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah-Vol-1.epub) · [Kobo](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah/releases/download/v2.0.0/Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah-Vol-1.kepub.epub)
+- [Pilgrimage, Volume II](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah) — Al-Madinah through Meccah, appendices. [EPUB](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah/releases/download/v2.0.0/Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah-Vol-2.epub) · [Kobo](https://github.com/downeasternman/pilgrimage-to-al-madinah-and-meccah/releases/download/v2.0.0/Personal-Narrative-of-a-Pilgrimage-to-Al-Madinah-and-Meccah-Vol-2.kepub.epub)
 - [First Footsteps in East Africa](https://github.com/downeasternman/first-footsteps-in-east-africa) — Burton’s 1856 journey to Harar. [EPUB](https://github.com/downeasternman/first-footsteps-in-east-africa/releases/download/v1.0.0/First-Footsteps-in-East-Africa.epub) · [Kobo](https://github.com/downeasternman/first-footsteps-in-east-africa/releases/download/v1.0.0/First-Footsteps-in-East-Africa.kepub.epub)
 
 ## Forthcoming
 
-Nights Volumes 9–10, and the Pilgrimage as two volumes.
+Nights Volumes 9–10.
 
 ## Support this edition
 
-If these books are useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 9–10 of the Nights and prepare the Pilgrimage as two volumes.
+If these books are useful, you can support the work at [GitHub Sponsors](https://github.com/sponsors/downeasternman). Support helps finish Volumes 9–10 of the Nights.
 
 If you want another public-domain book prepared the same way, with linked notes and EPUB and Kobo files, open an issue on this repository and name the book.
